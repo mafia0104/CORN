@@ -1,0 +1,20 @@
+{
+  "name": "corn-revolution-clone",
+  "version": "1.0.0",
+  "description": "Reverse engineered clone of Pioneer - Corn. Revolutionized. (Resn 3D WebGL experience)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "threejs",
+    "webgl",
+    "reverse-engineering",
+    "resn",
+    "pioneer",
+    "corn-revolution"
+  ],
+  "author": "",
+  "license": "MIT"
+}
