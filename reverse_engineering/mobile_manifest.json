@@ -1,0 +1,227 @@
+{
+  "textures": [
+    {
+      "id": "arrowhead-down",
+      "url": "images/arrowhead-down.png"
+    },
+    {
+      "id": "corteva-logo",
+      "url": "textures/corteva-logo.png"
+    },
+    {
+      "id": "registered",
+      "url": "textures/registered.png"
+    },
+    {
+      "id": "msdf-manifold",
+      "url": "fonts/Manifold/manifold-msdf.png"
+    },
+    {
+      "id": "msdf-gilroy",
+      "url": "fonts/Gilroy/gilroy-msdf.png"
+    },
+    {
+      "id": "manifold-gradient-map",
+      "url": "fonts/Manifold/gradient-map.png"
+    },
+    {
+      "id": "icons-2",
+      "url": "images/icons/icons-2.png"
+    },
+    {
+      "id": "icons-1",
+      "url": "images/icons/icons-1.png"
+    },
+    {
+      "id": "icons-0",
+      "url": "images/icons/icons-0.png"
+    },
+    {
+      "id": "arrow-link-external",
+      "url": "images/icons/arrow-link-external.png"
+    },
+    {
+      "id": "arrow-link",
+      "url": "images/icons/arrow-link.png"
+    },
+    {
+      "id": "post-noise",
+      "url": "textures/testing/post-noise.png"
+    },
+    {
+      "id": "map-grade-field",
+      "url": "images/field/map-grade.png"
+    },
+    {
+      "id": "map-field-diffuse-combined",
+      "url": "textures/field/map-field-diffuse-combined0@mipmaps.png"
+    }
+  ],
+  "compressed": [
+    {
+      "id": "landing-alpha",
+      "url": "compressed/[format]/landing/graded/alpha.ktx"
+    },
+    {
+      "id": "landing-hair-alpha",
+      "url": "compressed/[format]/landing/hair/alpha.ktx"
+    },
+    {
+      "id": "landing-top-left",
+      "url": "compressed/[format]/landing/graded/TOP_L.ktx"
+    },
+    {
+      "id": "landing-top-right",
+      "url": "compressed/[format]/landing/graded/TOP_R.ktx"
+    },
+    {
+      "id": "landing-bottom-left",
+      "url": "compressed/[format]/landing/graded/BOTTOM_L.ktx"
+    },
+    {
+      "id": "landing-bottom-right",
+      "url": "compressed/[format]/landing/graded/BOTTOM_R.ktx"
+    },
+    {
+      "id": "landing-hair-top-l",
+      "url": "compressed/[format]/landing/hair/HAIR_TOP_L_.ktx"
+    },
+    {
+      "id": "landing-hair-top-r",
+      "url": "compressed/[format]/landing/hair/HAIR_TOP_R_.ktx"
+    },
+    {
+      "id": "landing-hair-bottom-l",
+      "url": "compressed/[format]/landing/hair/HAIR_BOTTOM_L_.ktx"
+    },
+    {
+      "id": "landing-hair-bottom-r",
+      "url": "compressed/[format]/landing/hair/HAIR_BOTTOM_R_.ktx"
+    },
+    {
+      "id": "map-ground-diffuse",
+      "url": "compressed/[format]/field/map-ground-diffuse@mipmaps.ktx"
+    },
+    {
+      "id": "map-cloud-noise",
+      "url": "compressed/[format]/field/map-cloud-noise@mipmaps.ktx"
+    },
+    {
+      "id": "map-kernel-diffuse",
+      "url": "compressed/[format]/kernel/map_diffuse_kernel.ktx"
+    },
+    {
+      "id": "map-kernel-bump",
+      "url": "compressed/[format]/kernel/map_bump_kernel.ktx"
+    },
+    {
+      "id": "map-kernel-matcap-mult",
+      "url": "compressed/[format]/kernel/map_matcap_mult.ktx"
+    },
+    {
+      "id": "map-kernel-matcap-screen",
+      "url": "compressed/[format]/kernel/map_matcap_screen.ktx"
+    },
+    {
+      "id": "map-kernel-bg",
+      "url": "compressed/[format]/kernel/map_bg.ktx"
+    },
+    {
+      "id": "stalk-soil-default",
+      "url": "compressed/[format]/testing/soil/soil_default@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-soil-normal",
+      "url": "compressed/[format]/testing/soil-normal.ktx"
+    },
+    {
+      "id": "stalk-soil-displacement",
+      "url": "compressed/[format]/testing/soil-displacement.ktx"
+    },
+    {
+      "id": "stalk-soil-nutrients-clay",
+      "url": "compressed/[format]/testing/soil/soil_nutrients_clay@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-soil-nutrients-loam",
+      "url": "compressed/[format]/testing/soil/soil_nutrients_loam@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-soil-nutrients-sand",
+      "url": "compressed/[format]/testing/soil/soil_nutrients_sand@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-plant-shadow",
+      "url": "compressed/[format]/testing/plantShadow.ktx"
+    },
+    {
+      "id": "stalk-bg",
+      "url": "compressed/[format]/testing/bg.ktx"
+    },
+    {
+      "id": "stalk-bg-corn",
+      "url": "compressed/[format]/testing/bg_corn.ktx"
+    },
+    {
+      "id": "stalk-bg-plant",
+      "url": "compressed/[format]/testing/SingleStalk_DifF_0007@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-bg-plant-reveal",
+      "url": "compressed/[format]/testing/SingleStalk_DifF_0007_reveal@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-reveal-map",
+      "url": "compressed/[format]/testing/revealMap.ktx"
+    },
+    {
+      "id": "stalk-bg-plant-death",
+      "url": "compressed/[format]/testing/SingleStalk_DifF_0007_DEAD@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-screen",
+      "url": "compressed/[format]/testing/main-stalk/stalk-screen@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-diffuse-flat",
+      "url": "compressed/[format]/testing/main-stalk/stalk_diffuse_flat@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-diffuse-shadow",
+      "url": "compressed/[format]/testing/main-stalk/stalk_diffuse_shadow@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-energy",
+      "url": "compressed/[format]/testing/main-stalk/stalk_energy@mipmaps.ktx"
+    },
+    {
+      "id": "stalk-rain-texture",
+      "url": "compressed/[format]/testing/rainTexture.ktx"
+    },
+    {
+      "id": "stalk-lens-flare",
+      "url": "compressed/[format]/testing/lens-flare.ktx"
+    },
+    {
+      "id": "pot-diffuse",
+      "url": "compressed/[format]/pot/diffuse_pot@mipmaps.ktx"
+    },
+    {
+      "id": "pot-bg-diffuse",
+      "url": "compressed/[format]/pot/bg_pot_diffuse.ktx"
+    }
+  ],
+  "images": [],
+  "video": [],
+  "audio": [],
+  "other": [
+    {
+      "id": "msdf-manifold-data",
+      "url": "fonts/Manifold/manifold.json"
+    },
+    {
+      "id": "msdf-gilroy-data",
+      "url": "fonts/Gilroy/gilroy.json"
+    }
+  ]
+}
